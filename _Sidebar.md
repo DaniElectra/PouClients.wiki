@@ -1,4 +1,4 @@
-- [Home](..)
-- [Online connection](../Online-connection-(Overview))
+- [Home](https://github.com/DaniElectra/PouClients/wiki)
+- [Online connection](Online-connection-(Overview))
   - [Authentication](Online-connection-(Authentication))
   - [Services](Online-services)
