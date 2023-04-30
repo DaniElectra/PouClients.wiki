@@ -1,3 +1,3 @@
 - [Home](..)
 - [Online connection](../Online-connection-(Overview))
-  - [Authentication](../Online-connection-(Authentication))
+  - [Authentication](Online-connection-(Authentication))
