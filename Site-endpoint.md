@@ -18,7 +18,7 @@ This method checks if the provided email address is registered on the server. If
 | --- | --- |
 | e | The email address to check. |
 
-### Response
+#### Response
 
 | Type | Field | Notes |
 | --- | --- | --- |
