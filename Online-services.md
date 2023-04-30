@@ -2,7 +2,7 @@ The Pou game server has various endpoints to perform social actions.
 
 Below is the list of currently documented endpoints:
 
-### `http://app.pou.me/ajax/site` endpoints
+### [`http://app.pou.me/ajax/site` endpoint](Site-endpoint)
 
 - POST site/check_email
 - POST site/reset_password
@@ -11,7 +11,7 @@ Below is the list of currently documented endpoints:
 - GET site/top_scores
 - POST site/login
 
-### `http://app.pou.me/ajax/account` endpoints
+### `http://app.pou.me/ajax/account` endpoint
 
 - POST account/save
 - POST account/logout
@@ -23,7 +23,7 @@ Below is the list of currently documented endpoints:
 - POST account/change_password
 - POST account/scores
 
-### `http://app.pou.me/ajax/user` endpoints
+### `http://app.pou.me/ajax/user` endpoint
 
 - POST user/send_message
 - GET user/favorites
@@ -36,7 +36,7 @@ Below is the list of currently documented endpoints:
 - POST user/play
 - GET user/messages
 
-### `http://app.pou.me/ajax/search` endpoints
+### `http://app.pou.me/ajax/search` endpoint
 
 - POST search/visit_user_by_nickname
 - POST search/visit_user_by_email
@@ -45,11 +45,15 @@ Below is the list of currently documented endpoints:
 - GET search/friend_by_email
 - GET search/random_friend
 
-### `http://app.pou.me/ajax/game` endpoints
+### `http://app.pou.me/ajax/game` endpoint
 
 - GET game/session/info
 - POST game/session/edit
 
-### `http://app.pou.me/ajax/store` endpoints
+## `http://app.pou.me/ajax/notification` endpoint
+
+- POST notification/claim
+
+### `http://app.pou.me/ajax/store` endpoint
 
 - POST store/thumb
