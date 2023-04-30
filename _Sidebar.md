@@ -2,4 +2,4 @@
 - [Online connection](Online-connection-(Overview))
   - [Authentication](Online-connection-(Authentication))
   - [Services](Online-services)
-    - [ajax/site](Site-endpoints)
+    - [ajax/site](Site-endpoint)
