@@ -1,5 +1,6 @@
 - [Home](https://github.com/DaniElectra/PouClients/wiki)
 - [Online connection](Online-connection-(Overview))
   - [Authentication](Online-connection-(Authentication))
+  - [Common objects](Online-common-objects)
   - [Services](Online-services)
     - [ajax/site](Site-endpoint)
