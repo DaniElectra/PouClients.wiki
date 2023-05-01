@@ -25,3 +25,16 @@ The login process is the following:
 1. The server checks if the email address is registered.
 2. If it is, it sends a message to the client about it `{"registered": true}`
 3. If the password provided by the client is correct, the server sends a `unn_session` cookie, some account information and the current save state stored on it.
+
+## PouHash
+
+Some methods use a custom MD5 function to validate the data being sent to the server. This is applied on methods like saving the current state, deleting an account, or editing the data of a game session.
+
+This function appends some text at the start of the data: `MD5("p@v_" + data)`
+
+```python
+def pou_hash(data: str):
+    payload = "p@v_" + data
+    hash = hashlib.md5(payload.encode("utf-8")).hexdigest()
+    return hash
+```
