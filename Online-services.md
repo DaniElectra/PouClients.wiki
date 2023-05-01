@@ -11,7 +11,7 @@ Below is the list of currently documented endpoints:
 - GET site/top_scores
 - POST site/login
 
-### `http://app.pou.me/ajax/account` endpoint
+### [`http://app.pou.me/ajax/account` endpoint](Account-endpoint)
 
 - POST account/save
 - POST account/logout
