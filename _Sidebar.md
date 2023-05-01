@@ -4,3 +4,4 @@
   - [Common objects](Online-common-objects)
   - [Services](Online-services)
     - [ajax/site](Site-endpoint)
+    - [ajax/account](Account-endpoint)
