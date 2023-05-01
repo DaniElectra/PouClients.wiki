@@ -8,7 +8,7 @@
 - [POST account/change_email](#post-accountchange_email)
 - [POST account/check_password](#post-accountcheck_password)
 - [POST account/change_password](#post-accountchange_password)
-- POST account/scores
+- [POST account/scores](#post-accountscores)
 
 ## POST account/save
 
