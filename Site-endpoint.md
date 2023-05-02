@@ -1,3 +1,5 @@
+| This endpoint does not require [authentication](Online-connection-(Authentication)) |
+| --- |
 
 ## Methods
 - [POST site/check_email](#post-sitecheck_email)
@@ -8,9 +10,6 @@
 - [POST site/login](#post-sitelogin)
 
 ## POST site/check_email
-
-| This method does not require [authentication](Online-connection-(Authentication)). |
-| --- |
 
 This method checks if the provided email address is registered on the server. If the email is not registered, the server returns a captcha for registration.
 
@@ -32,9 +31,6 @@ This method checks if the provided email address is registered on the server. If
 
 ## POST site/reset_password
 
-| This method does not require [authentication](Online-connection-(Authentication)). |
-| --- |
-
 This method sends a new password to the email address of the provided account.
 
 ### Parameters
@@ -52,9 +48,6 @@ This method sends a new password to the email address of the provided account.
 
 ## GET site/top_likes
 
-| This method does not require [authentication](Online-connection-(Authentication)). |
-| --- |
-
 This method returns a ranking of the 20 most liked accounts on the server.
 
 ### Parameters
@@ -65,7 +58,7 @@ This method has no parameters.
 
 | Type | Field | Notes |
 | --- | --- | --- |
-| array<[UserLikeInfo](#UserLikeInfo)> | items | Ranking of the most liked accounts. |
+| array<[UserInfo](Online-common-objects#UserInfo)> | items | Ranking of the most liked accounts. |
 | bool | ok | If the request has been successful. |
 
 ## POST site/register
@@ -91,9 +84,6 @@ This method creates a new account with the provided email address if the captcha
 
 ## GET site/top_scores
 
-| This method does not require [authentication](Online-connection-(Authentication)). |
-| --- |
-
 This method returns a ranking of the 20 users with the highest score on the selected game during a period of time.
 
 ### Parameters
@@ -111,9 +101,6 @@ This method returns a ranking of the 20 users with the highest score on the sele
 | bool | ok | If the request has been successful. |
 
 ## POST site/login
-
-| This method does not require [authentication](Online-connection-(Authentication)). |
-| --- |
 
 This method tries to login the client with the provided email address and password. If the request is successful, the response sets a session cookie `unn_session` for handling the session.
 
@@ -141,20 +128,6 @@ This method tries to login the client with the provided email address and passwo
 | array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unknown purpose. |
 
 ## Objects
-
-### UserLikeInfo
-
-This object holds information about the user's relationship with the client's account and the number of likes it has.
-
-| Type | Field | Notes |
-| --- | --- | --- |
-| string | i | Numeric ID of the user. |
-| string | n | User nickname. |
-| string | minI | Object holding the Pou data of the user as a string. |
-| string | l | Unknown purpose. |
-| string | nL | Number of likes the user has. |
-| int | iL | Optional (requires authentication). Bool telling if the client's account likes the user as an integer. |
-| int | lM | Optional (requires authentication). Bool telling if the user likes the client's account as an integer. |
 
 ### UserScoreInfo
 
