@@ -5,3 +5,4 @@
   - [Services](Online-services)
     - [ajax/site](Site-endpoint)
     - [ajax/account](Account-endpoint)
+    - [ajax/user](User-endpoint)
