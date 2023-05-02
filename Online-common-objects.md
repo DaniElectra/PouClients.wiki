@@ -1,6 +1,7 @@
 Pou shares some objects between multiple methods of the API. Below is the list of those methods:
 
 - [Notification](#notification)
+- [UserInfo](#userinfo)
 
 ### Notification
 
@@ -15,3 +16,17 @@ The purpose of this object is unknown, but can be handled by the client if avail
 | int | a | Unknown. |
 | int | u2I | Unknown. |
 | int | o2I | Unknown. |
+
+### UserInfo
+
+This object holds information about the user's relationship with the client's account and the number of likes it has.
+
+| Type | Field | Notes |
+| --- | --- | --- |
+| string | i | Numeric ID of the user. |
+| string | n | User nickname. |
+| string | minI | Object holding the Pou data of the user as a string. |
+| string | l | Unknown purpose. |
+| string | nL | Number of likes the user has. |
+| int | iL | Optional (requires authentication). Bool telling if the client's account likes the user as an integer. |
+| int | lM | Optional (requires authentication). Bool telling if the user likes the client's account as an integer. |
