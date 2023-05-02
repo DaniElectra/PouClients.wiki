@@ -188,6 +188,7 @@ This method creates a new game session on the selected game with the provided ac
 | --- | --- |
 | id | Account ID as opponent. |
 | g | Game ID. |
+| v | Game version? Always 1. |
 
 ### Response
 
