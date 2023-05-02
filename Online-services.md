@@ -23,7 +23,7 @@ Below is the list of currently documented endpoints:
 - POST account/change_password
 - POST account/scores
 
-### `http://app.pou.me/ajax/user` endpoint
+### [`http://app.pou.me/ajax/user` endpoint](User-endpoint)
 
 - POST user/send_message
 - GET user/favorites
