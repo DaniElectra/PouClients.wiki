@@ -177,6 +177,7 @@ Instead of:
 | int | page | Page number. |
 | int | perPage | Game sessions per page. |
 | bool | ok | If the request has been successful. |
+| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unknown purpose. |
 
 ## POST user/play
 
@@ -200,6 +201,7 @@ This method creates a new game session on the selected game with the provided ac
 | int | tO | Number of current turn. |
 | int | lT | Unix timestamp of creation of game session. |
 | bool | ok | If the request has been successful. |
+| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unknown purpose. |
 
 ## GET user/messages
 
