@@ -6,3 +6,4 @@
     - [ajax/site](Site-endpoint)
     - [ajax/account](Account-endpoint)
     - [ajax/user](User-endpoint)
+    - [ajax/search](Search-endpoint)
