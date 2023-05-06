@@ -36,7 +36,7 @@ Below is the list of currently documented endpoints:
 - POST user/play
 - GET user/messages
 
-### `http://app.pou.me/ajax/search` endpoint
+### [`http://app.pou.me/ajax/search` endpoint](Search-endpoint)
 
 - POST search/visit_user_by_nickname
 - POST search/visit_user_by_email
