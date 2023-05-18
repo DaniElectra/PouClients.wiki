@@ -173,7 +173,7 @@ Instead of:
 
 | Type | Field | Notes |
 | --- | --- | --- |
-| array<[GameSessionInfo](#gamesessioninfo)> | items | List of game sessions limited to the number of sessions per page. |
+| array<[GameSessionInfo](Online-game-sessions#gamesessioninfo)> | items | List of game sessions limited to the number of sessions per page. |
 | int | page | Page number. |
 | int | perPage | Game sessions per page. |
 | bool | ok | If the request has been successful. |
@@ -223,21 +223,6 @@ This method looks up the list of messages that have been posted to the specified
 | bool | ok | If the request has been successful. |
 
 ## Objects
-
-### GameSessionInfo
-
-This object contains information about a game session. The player who has the turn is identified by a number (1 or 2). The player who created the session has the number 1.
-
-| Type | Field | Notes |
-| --- | --- | --- |
-| int | i | Game session ID. |
-| int | t | Turn count. |
-| int | tO | Number of current turn. |
-| int | lT | Unix timestamp of when the last turn was played. |
-| int | mI | Number of my turn. |
-| int | oI | Opponent ID. |
-| string | oN | Opponent nickname. |
-| string | oMinI | Object holding the Pou data of the opponent as a string. |
 
 ### UserMessage
 
