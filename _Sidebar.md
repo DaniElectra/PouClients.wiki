@@ -2,6 +2,7 @@
 - [Online connection](Online-connection-(Overview))
   - [Authentication](Online-connection-(Authentication))
   - [Common objects](Online-common-objects)
+  - [Game sessions](Online-game-sessions)
   - [Services](Online-services)
     - [ajax/site](Site-endpoint)
     - [ajax/account](Account-endpoint)
