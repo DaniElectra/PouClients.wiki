@@ -45,7 +45,7 @@ Below is the list of currently documented endpoints:
 - GET search/friend_by_email
 - GET search/random_friend
 
-### `http://app.pou.me/ajax/game` endpoint
+### [`http://app.pou.me/ajax/game` endpoint](Game-endpoint)
 
 - GET game/session/info
 - POST game/session/edit
