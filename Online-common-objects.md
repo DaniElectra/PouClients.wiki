@@ -5,7 +5,7 @@ Pou shares some objects between multiple methods of the API. Below is the list o
 
 ### Notification
 
-The purpose of this object is unknown, but can be handled by the client if available.
+The purpose of this object is unknown. When a server API sends "unclaimed notifications" to the client, the client handles the notification and sends [notification/claim](Notification-endpoint#post-notificationclaim) to let the server know that the notification was handled.
 
 | Type | Field | Notes |
 | --- | --- | --- |
