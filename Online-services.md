@@ -50,7 +50,7 @@ Below is the list of currently documented endpoints:
 - GET game/session/info
 - POST game/session/edit
 
-### `http://app.pou.me/ajax/notification` endpoint
+### [`http://app.pou.me/ajax/notification` endpoint](Notification-endpoint)
 
 - POST notification/claim
 
