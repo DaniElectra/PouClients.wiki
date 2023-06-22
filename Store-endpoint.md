@@ -23,5 +23,5 @@ The payload is a base64-encoded PNG file of the client's Pou. The base64 string 
 
 | Type | Field | Notes |
 | --- | --- | --- |
-| bool | url | URL of the Pou merchandising store. |
+| string | url | URL of the Pou merchandising store. |
 | bool | success | If the request has been successful. |
