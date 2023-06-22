@@ -54,6 +54,6 @@ Below is the list of currently documented endpoints:
 
 - POST notification/claim
 
-### `http://app.pou.me/ajax/store` endpoint
+### [`http://app.pou.me/ajax/store` endpoint](Store-endpoint)
 
 - POST store/thumb
