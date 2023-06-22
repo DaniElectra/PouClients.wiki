@@ -9,3 +9,4 @@
     - [ajax/user](User-endpoint)
     - [ajax/search](Search-endpoint)
     - [ajax/game](Game-endpoint)
+    - [ajax/notification](Notification-endpoint)
