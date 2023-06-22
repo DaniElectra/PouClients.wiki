@@ -7,7 +7,7 @@
 
 ## POST store/thumb
 
-This method requests the server the URL of the Pou merchandising store.
+This method requests to the server the URL of the Pou merchandising store.
 
 ### Parameters
 
