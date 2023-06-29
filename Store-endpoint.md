@@ -17,7 +17,7 @@ This method requests to the server the URL of the Pou merchandising store.
 
 ### Payload
 
-The payload is a base64-encoded PNG file of the client's Pou. The base64 string is wrapped every 0x4A (74) bytes. This is because no [flags](https://developer.android.com/reference/android/util/Base64#constants_1) are set on the client when encoding the image to base64.
+The payload is a base64-encoded PNG file of the client's Pou.
 
 ### Response
 
