@@ -8,7 +8,17 @@ Since the requests are made using HTTP with no security, the account password se
 
 The registration process goes as follows:
 
-![Pou registration diagram](https://user-images.githubusercontent.com/112760654/235349653-fe4efec9-54b8-4860-ac58-13aaf28dc003.svg)
+```mermaid
+sequenceDiagram
+    participant Client (user)
+    participant Game server
+    Client (user) ->> Game server: Email address
+    Game server ->> Client (user): Captcha
+    Client (user) -->> Game server: Captcha answer
+    Game server ->> Client (user): Session cookie, default nickname
+    Client (user) -->> Game server: Change password, nickname
+    Note over Game server,Client (user): Game services
+```
 
 1. The server checks if the email address is registered.
 2. If it isn't, it replies with a captcha as a base64-encoded custom PNG image.
@@ -20,7 +30,16 @@ The registration process goes as follows:
 
 The login process is the following:
 
-![Pou login diagram](https://user-images.githubusercontent.com/112760654/235350111-14d2f2c2-e7e2-49eb-9050-9fd4a46b3120.svg)
+```mermaid
+sequenceDiagram
+    participant Client (user)
+    participant Game server
+    Client (user) ->> Game server: Email address
+    Game server -->> Client (user): Not registered
+    Client (user) ->> Game server: Password
+    Game server -->> Client (user): Session cookie, account info, save state
+    Note over Game server,Client (user): Game services
+```
 
 1. The server checks if the email address is registered.
 2. If it is, it sends a message to the client about it `{"registered": true}`
