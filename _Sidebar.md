@@ -12,3 +12,4 @@
     - [ajax/notification](Notification-endpoint)
     - [ajax/store](Store-endpoint)
 - [Pou vs Pou](Pou-vs-Pou-(Overview))
+  - [Authentication](Pou-vs-Pou-(Authentication))
