@@ -13,7 +13,7 @@ The host will open UDP port 27110 and listen over the local network. When a clie
 | Type | Field | Notes |
 | --- | --- | --- |
 | int | rN | Random number used for validating sessions. |
-| string | mC | MD5("p0v" + rN + "s") |
+| string | mC | [PVPClientHash](Pou-vs-Pou-(Authentication)#pvphash)(rN) |
 | int | gI | Game ID. |
 
 Once the host receives this packet, it will verify the MD5 hash and if the game ID matches with the game ID of the session. If it matches, it will send the following JSON payload to the client:
@@ -23,7 +23,7 @@ Once the host receives this packet, it will verify the MD5 hash and if the game 
 | Type | Field | Notes |
 | --- | --- | --- |
 | string | n | Name of the session. |
-| string | mC | MD5("p0v" + rN from broadcast packet + "s") |
+| string | mC | [PVPHostHash](Pou-vs-Pou-(Authentication)#pvphash)(rN from broadcast packet) |
 
 The client will verify the MD5 hash sent by the host, and if it's valid, it will display the session on the session list.
 
