@@ -74,10 +74,10 @@ This method has no parameters.
 
 | Type | Field | Notes |
 | --- | --- | --- |
-| bool | ok | If the login has been successful. |
+| bool | ok | If the request has been successful. |
 | string | i | Numeric account ID. |
 | string | e | Email address of the account. |
-| bool | hP | Unknown purpose. |
+| bool | hP | If the account has a password. |
 | string | n | Account nickname. |
 | string | t | Unknown purpose. Looks like a remnant of minInfo. |
 | string | l | Unknown purpose. |
