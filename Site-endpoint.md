@@ -26,8 +26,8 @@ This method checks if the provided email address is registered on the server. If
 | bool | registered | If the email address is registered on the server. |
 | string | capId | Optional. Captcha ID to validate. |
 | int | capLen | Optional. Number of characters the captcha has. |
-| string | capImg | Optional. base64-encoded PNG captcha to validate. |
-| bool | sentNewPassword | Optional. Unknown purpose. |
+| string | capImg | Optional. base64-encoded PNG captcha to validate. The 11th character has to be removed for decoding to work. |
+| bool | sentNewPassword | Optional. If the account exists and doesn't have a password, this field is set to true and a password is sent to the email address of the account. |
 
 ## POST site/reset_password
 
@@ -79,8 +79,8 @@ This method creates a new account with the provided email address if the captcha
 | --- | --- | --- |
 | bool | success | If the registration has been successful. |
 | string | nickname | Account nickname. This entry is unused. |
-| int | i | The account ID. |
-| string | n | The account nickname. |
+| int | i | Account ID. |
+| string | n | Acount nickname. |
 
 ## GET site/top_scores
 
@@ -118,7 +118,7 @@ This method tries to login the client with the provided email address and passwo
 | int | i | Account ID. |
 | string | n | Account nickname. |
 | string | t | Unknown purpose. Looks like a remnant of minI. |
-| bool | hP | Unknown purpose. |
+| bool | hP | If the account has a password. |
 | string | nF | Number of favorites of the account. |
 | string | nL | Number of likers of the account. |
 | string | state | Object of the current save state of the account as a string. |
