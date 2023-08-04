@@ -13,7 +13,7 @@
 
 ## POST user/send_message
 
-This method sends a message from a list of predefined messages to another user.
+This method sends a message from a list of predefined messages to another user. If the message was previously sent to the user, the already existing message will be reordered as the most recent message.
 
 ### Parameters
 
@@ -177,7 +177,7 @@ Instead of:
 | int | page | Page number. |
 | int | perPage | Game sessions per page. |
 | bool | ok | If the request has been successful. |
-| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unknown purpose. |
+| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unclaimed awards. |
 
 ## POST user/play
 
@@ -201,7 +201,7 @@ This method creates a new game session on the selected game with the provided ac
 | int | tO | Number of current turn. |
 | int | lT | Unix timestamp of creation of game session. |
 | bool | ok | If the request has been successful. |
-| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unknown purpose. |
+| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unclaimed awards. |
 
 ## GET user/messages
 
