@@ -16,15 +16,17 @@ sequenceDiagram
     Game server ->> Client (user): Captcha
     Client (user) -->> Game server: Captcha answer
     Game server ->> Client (user): Session cookie, default nickname
-    Client (user) -->> Game server: Change password, nickname
+    opt If fields are set
+        Client (user) -->> Game server: Change password, nickname
+    end
     Note over Game server,Client (user): Game services
 ```
 
 1. The server checks if the email address is registered.
-2. If it isn't, it replies with a captcha as a base64-encoded custom PNG image.
+2. If it isn't, it replies with a captcha as a base64-encoded PNG image. The 11th character has to be removed for decoding to work.
 3. If the answer provided by the client is valid, the server provides a `unn_session` session cookie and makes a random nickname. The default password is `""`, without the quote marks.
 4. The client saves the current state of the game to the server.
-5. The client chenges the password and nickname of the account, in that order.
+5. The user will be prompted to set a password and nickname. If the user changes those fields, the client will modify the password and nickname of the account, in that order.
 
 ## Login
 
