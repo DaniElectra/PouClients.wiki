@@ -5,7 +5,9 @@ Pou shares some objects between multiple methods of the API. Below is the list o
 
 ### Notification
 
-The purpose of this object is unknown. When a server API sends "unclaimed notifications" to the client, the client handles the notification and sends [notification/claim](Notification-endpoint#post-notificationclaim) to let the server know that the notification was handled.
+This object has the purpose of giving awards to the player's Pou during certain events, like free coins during Christmas for a period of time.
+
+When a server API sends unclaimed awards to the client, the client handles the notification and sends [notification/claim](Notification-endpoint#post-notificationclaim) to let the server know that the notification was handled.
 
 | Type | Field | Notes |
 | --- | --- | --- |
