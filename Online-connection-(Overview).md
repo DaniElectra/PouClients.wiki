@@ -18,7 +18,7 @@ All requests have parameters about the version of the Pou client.
 
 | Field | Notes |
 | --- | --- |
-| _a | Unknown. This parameter is always set to 1. |
+| _a | An indicator to access the API. This parameter is always set to 1 by the client. If not set, the server will return an HTML page. |
 | _c | Unknown. This parameter has the value of the major version of the APK. |
 | _v | The client version. This parameter holds the value of the minor version of the APK. |
 | _r | The client revision. This parameter is usually set to the versionCode of the APK. |
