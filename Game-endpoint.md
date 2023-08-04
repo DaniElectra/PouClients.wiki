@@ -29,7 +29,7 @@ This method returns the data of a game session.
 | string | wB | Number of winner player as a string. |
 | string | wC | Unknown purpose. |
 | bool | ok | If the request has been successful. |
-| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unknown purpose. |
+| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unclaimed awards. |
 
 ## POST game/session/edit
 
