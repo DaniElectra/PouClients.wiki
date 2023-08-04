@@ -125,7 +125,7 @@ This method tries to login the client with the provided email address and passwo
 | int | version | Version the last save was made. |
 | int | revision | Revision the last save was made. |
 | bool | success | If the login has been successful. |
-| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unknown purpose. |
+| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unclaimed awards. |
 
 ## Objects
 
