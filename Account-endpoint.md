@@ -32,7 +32,7 @@ This methods saves the current Pou and game state to the server.
 | Type | Field | Notes |
 | --- | --- | --- |
 | bool | success | If the request has been successful. |
-| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unknown purpose. |
+| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unclaimed awards. |
 
 ## POST account/logout
 
@@ -83,7 +83,7 @@ This method has no parameters.
 | string | l | Unknown purpose. |
 | string | nF | Number of favorites of the account. |
 | string | nL | Number of likers of the account. |
-| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unknown purpose. |
+| array<[Notification](Online-common-objects#notification)> | unclaimedNotifications | Optional. Unclaimed awards. |
 
 ## POST account/change_nickname
 
