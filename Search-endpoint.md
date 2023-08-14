@@ -7,6 +7,8 @@
 - [GET search/friend_by_email](#get-searchfriend_by_email)
 - [GET search/random_friend](#get-searchrandom_friend)
 
+**Note**: the GET operations of this endpoint can be used for searching banned users.
+
 ## POST search/visit_user_by_nickname
 
 This method searches a user by using its nickname and registers a visit from the client's account.
