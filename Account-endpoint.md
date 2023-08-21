@@ -25,7 +25,7 @@ This methods saves the current Pou and game state to the server.
 | Type | Field | Notes |
 | --- | --- | --- |
 | string | state | The current game state of the client's account. |
-| string | minInfo | The current Pou state of the client's account. |
+| string | minInfo | The current [Pou state](Online-common-objects#mininfo) of the client's account. |
 
 ### Response
 
@@ -79,7 +79,7 @@ This method has no parameters.
 | string | e | Email address of the account. |
 | bool | hP | If the account has a password. |
 | string | n | Account nickname. |
-| string | t | Unknown purpose. Looks like a remnant of minInfo. |
+| string | t | Unknown purpose. Looks like a remnant of [minInfo](Online-common-objects#mininfo). |
 | string | l | Unknown purpose. |
 | string | nF | Number of favorites of the account. |
 | string | nL | Number of likers of the account. |
