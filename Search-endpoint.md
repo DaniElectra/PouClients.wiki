@@ -99,7 +99,7 @@ This method searches a user by using its nickname. Although the method is labele
 | bool | found | If the user has been found. |
 | string | i | Account ID of the user. |
 | string | n | Nickname of the user. |
-| string | minI | Object holding the Pou data of the user as a string. |
+| string | minI | Object holding the [Pou data](Online-common-objects#mininfo) of the user as a string. |
 | string | l | Unknown purpose. |
 | string | nF | Number of favorites of the user. |
 | string | nL | Number of likers of the user. |
@@ -121,7 +121,7 @@ This method searches a user by using its email address. Although the method is l
 | bool | found | If the user has been found. |
 | string | i | Account ID of the user. |
 | string | n | Nickname of the user. |
-| string | minI | Object holding the Pou data of the user as a string. |
+| string | minI | Object holding the [Pou data](Online-common-objects#mininfo) of the user as a string. |
 | string | l | Unknown purpose. |
 | string | nF | Number of favorites of the user. |
 | string | nL | Number of likers of the user. |
@@ -141,7 +141,7 @@ This method has no parameters.
 | bool | found | If the user has been found. |
 | string | i | Account ID of the user. |
 | string | n | Nickname of the user. |
-| string | minI | Object holding the Pou data of the user as a string. |
+| string | minI | Object holding the [Pou data](Online-common-objects#mininfo) of the user as a string. |
 | string | l | Unknown purpose. |
 | string | nF | Number of favorites of the user. |
 | string | nL | Number of likers of the user. |
