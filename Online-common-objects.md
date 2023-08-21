@@ -12,12 +12,24 @@ This object represents the aspect of the Pou of a user. Each element is represen
 | --- | --- | --- |
 | double | sz | Size of the Pou. |
 | double | ob | Obesity of the Pou. |
-| int | mus | Mustache. |
-| int | lip | Lipstick. |
+| int | mus | Optional. Mustache. |
+| int | lip | Optional. Lipstick. |
 | int | bCo | Body color. |
-| int | ouf | Outfit. |
-| int | o2I | Unknown. |
-| int | o2I | Unknown. |
+| int | ouf | Optional. Outfit. |
+| int | nek | Optional. Neck accesory. |
+| int | eCo | Eyes color. |
+| int | ela | Optional. Eyelash. |
+| int | eli | Optional. Eyeliner. |
+| int | esh | Optional. Eyes shadow color. |
+| int | egl | Optional. Eyeglasses. |
+| int | msk | Optional. Mask. |
+| int | brd | Optional. Beard. |
+| int | msk | Optional. Mask. |
+| int | wig | Optional. Wig. |
+| int | hBa | Optional. Headband. |
+| int | hat | Optional. Hat. |
+| int | stk | Optional. Sticker. |
+| int | sho | Optional. Shoes. |
 
 ### Notification
 
