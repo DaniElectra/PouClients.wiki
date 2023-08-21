@@ -232,5 +232,5 @@ This object stores a message that a user has sent to another.
 | --- | --- | --- |
 | string | sI | Numeric account ID of sender. |
 | string | sN | Sender nickname. |
-| string | sMinI | Object holding the Pou data of the sender as a string. |
+| string | sMinI | Object holding the [Pou data](Online-common-objects#mininfo) of the sender as a string. |
 | int | tI | Message type. |
