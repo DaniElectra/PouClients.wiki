@@ -117,7 +117,7 @@ This method tries to login the client with the provided email address and passwo
 | --- | --- | --- |
 | int | i | Account ID. |
 | string | n | Account nickname. |
-| string | t | Unknown purpose. Looks like a remnant of minI. |
+| string | t | Unknown purpose. Looks like a remnant of [minI](Online-common-objects#MinInfo). |
 | bool | hP | If the account has a password. |
 | string | nF | Number of favorites of the account. |
 | string | nL | Number of likers of the account. |
@@ -137,7 +137,7 @@ This object holds information about the user's relationship with the client's ac
 | --- | --- | --- |
 | string | i | Numeric ID of the user. |
 | string | n | User nickname. |
-| string | minI | Object holding the Pou data of the user as a string. |
+| string | minI | Object holding the [Pou data](Online-common-objects#MinInfo) of the user as a string. |
 | string | l | Unknown purpose. |
 | string | nL | Number of likes the user has. |
 | string | s | Numeric score. |
