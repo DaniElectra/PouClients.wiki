@@ -21,7 +21,7 @@ This object contains some information about a game session.
 | int | mI | Number of my turn. |
 | int | oI | Opponent ID. |
 | string | oN | Opponent nickname. |
-| string | oMinI | Object holding the Pou data of the opponent as a string. |
+| string | oMinI | Object holding the [Pou data](Online-common-objects#mininfo) of the opponent as a string. |
 
 ### GameSessionTable
 
