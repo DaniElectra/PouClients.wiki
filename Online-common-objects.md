@@ -55,7 +55,7 @@ This object holds information about the user's relationship with the client's ac
 | --- | --- | --- |
 | string | i | Numeric ID of the user. |
 | string | n | User nickname. |
-| string | minI | Object holding the Pou data of the user as a string. |
+| string | minI | Object holding the [Pou data](#mininfo) of the user as a string. |
 | string | l | Unknown purpose. |
 | string | nL | Number of likes the user has. |
 | int | iL | Optional (requires authentication). Bool telling if the client's account likes the user as an integer. |
