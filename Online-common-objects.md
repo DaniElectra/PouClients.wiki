@@ -1,7 +1,23 @@
 Pou shares some objects between multiple methods of the API. Below is the list of those methods:
 
+- [MinInfo](#mininfo)
 - [Notification](#notification)
 - [UserInfo](#userinfo)
+
+### MinInfo
+
+This object represents the aspect of the Pou of a user. Each element is represented with an ID as an integer, but the exact details are currently unknown.
+
+| Type | Field | Notes |
+| --- | --- | --- |
+| double | sz | Size of the Pou. |
+| double | ob | Obesity of the Pou. |
+| int | mus | Mustache. |
+| int | lip | Lipstick. |
+| int | bCo | Body color. |
+| int | ouf | Outfit. |
+| int | o2I | Unknown. |
+| int | o2I | Unknown. |
 
 ### Notification
 
