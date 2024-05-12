@@ -1,4 +1,5 @@
 - [Home](https://github.com/DaniElectra/PouClients/wiki)
+- [Game list](Game-List)
 - [Online connection](Online-connection-(Overview))
   - [Authentication](Online-connection-(Authentication))
   - [Common objects](Online-common-objects)
